@@ -51,6 +51,12 @@
   <path d="M83 226h236" stroke="#B58A55" stroke-opacity=".8"/>
   <circle cx="934" cy="166" r="125" stroke="#CDB3D8" stroke-opacity=".22"/>
   <ellipse cx="934" cy="166" rx="166" ry="48" transform="rotate(-17 934 166)" stroke="url(#orbit)" stroke-width="2"/>
+  <g transform="translate(934 166) rotate(-17)" fill="none" stroke="url(#orbit)" stroke-width="1.5">
+    <ellipse rx="150" ry="44" opacity=".55"/>
+  </g>
+  <g transform="translate(934 166) rotate(24)" fill="none" stroke="url(#orbit)" stroke-width="1.2">
+    <ellipse rx="184" ry="68" opacity=".32"/>
+  </g>
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7s" repeatCount="indefinite"/>
     <circle cx="934" cy="166" r="101" fill="url(#planet)"/>
@@ -62,9 +68,18 @@
     <circle cx="934" cy="166" r="101" fill="url(#shadow)"/>
     <path d="M841 121c24-35 62-55 103-55" stroke="#FFF7F1" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <circle cx="1095" cy="133" r="18" fill="#D8BFC5"/>
-  <circle cx="1088" cy="127" r="5" fill="#FFF7F1" fill-opacity=".4"/>
-  <circle cx="787" cy="215" r="8" fill="#B58A55"/>
+  <g transform="translate(934 166) rotate(-17)">
+    <circle r="13" fill="#D8BFC5" stroke="#FFF7F1" stroke-opacity=".65" stroke-width="1.5">
+      <animate attributeName="fill" values="#D8BFC5;#F0D8D5;#B9A6E8;#D8BFC5" dur="12s" repeatCount="indefinite"/>
+      <animateMotion dur="18s" repeatCount="indefinite" path="M 150,0 C 150,24.3 82.8,44 0,44 C -82.8,44 -150,24.3 -150,0 C -150,-24.3 -82.8,-44 0,-44 C 82.8,-44 150,-24.3 150,0"/>
+    </circle>
+  </g>
+  <g transform="translate(934 166) rotate(24)">
+    <circle r="8" fill="#B58A55" stroke="#FFF7F1" stroke-opacity=".65" stroke-width="1">
+      <animate attributeName="fill" values="#B58A55;#E5A18E;#A78BFA;#B58A55" dur="15s" begin="-3s" repeatCount="indefinite"/>
+      <animateMotion dur="27s" begin="-8s" repeatCount="indefinite" path="M 184,0 C 184,37.6 101.5,68 0,68 C -101.5,68 -184,37.6 -184,0 C -184,-37.6 -101.5,-68 0,-68 C 101.5,-68 184,-37.6 184,0"/>
+    </circle>
+  </g>
   <path d="m1081 231 43-19" stroke="#FFF7F1" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
   <circle cx="1127" cy="210" r="3" fill="#FFF7F1"/>
 </svg>
