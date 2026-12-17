@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#160F25"/>
+      <stop offset=".55" stop-color="#28133D"/>
+      <stop offset="1" stop-color="#48213D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(300 0 0 230 930 165)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="814" y1="72" x2="1059" y2="273" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0D8D5"/>
+      <stop offset=".42" stop-color="#B88EBD"/>
+      <stop offset="1" stop-color="#684177"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="907" y1="89" x2="1037" y2="263" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#291638" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1A1029" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="770" y1="163" x2="1093" y2="163" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8BFC5" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#E9C9CF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#D8BFC5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="planet-clip">
+      <circle cx="934" cy="166" r="101"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#space)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="20" stroke="#D8BFC5" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="#FFF7F1">
+    <circle cx="67" cy="52" r="1.5" opacity=".8"/><circle cx="176" cy="253" r="1" opacity=".65"/>
+    <circle cx="265" cy="66" r="1.2" opacity=".7"/><circle cx="348" cy="255" r="1.6" opacity=".72"/>
+    <circle cx="461" cy="48" r="1" opacity=".65"/><circle cx="550" cy="226" r="1.2" opacity=".65"/>
+    <circle cx="623" cy="88" r="1.7" opacity=".8"/><circle cx="731" cy="263" r="1" opacity=".6"/>
+    <circle cx="777" cy="54" r="1.4" opacity=".7"/><circle cx="1105" cy="73" r="1.7" opacity=".8"/>
+    <circle cx="1132" cy="232" r="1.1" opacity=".7"/><circle cx="104" cy="166" r="1" opacity=".7"/>
+  </g>
+  <path d="M82 97h54" stroke="#C9A6CF" stroke-width="2"/>
+  <text x="82" y="84" fill="#D9B9DF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4">FULL-STACK DEVELOPER  ·  PRODUCT STRATEGIST</text>
+  <text x="78" y="158" fill="#FFF7F1" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" letter-spacing="2">AYA NAKKABI</text>
+  <text x="82" y="196" fill="#D8BFC5" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">BUILDING DIGITAL WORLDS, ONE IDEA AT A TIME</text>
+  <path d="M83 226h236" stroke="#B58A55" stroke-opacity=".8"/>
+  <circle cx="934" cy="166" r="125" stroke="#CDB3D8" stroke-opacity=".22"/>
+  <ellipse cx="934" cy="166" rx="166" ry="48" transform="rotate(-17 934 166)" stroke="url(#orbit)" stroke-width="2"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7s" repeatCount="indefinite"/>
+    <circle cx="934" cy="166" r="101" fill="url(#planet)"/>
+    <g clip-path="url(#planet-clip)" opacity=".34" fill="#684177">
+      <path d="M837 107c21-16 31-4 48-13 13-7 16-21 34-18 17 2 14 18 2 28-14 11-2 23-19 31-12 6-29-2-42 9-15 12-29 1-28-14 1-9-5-16 5-23Z"/>
+      <path d="M961 158c17-17 42-11 49 1 9 15-6 22 5 35 9 11 4 25-11 28-15 4-25-10-37-4-16 9-31-5-24-20 6-13 5-29 18-40Z"/>
+      <path d="M861 204c10-9 24-7 30 2 7 11 0 16 7 24 6 8 0 17-11 18-10 1-15-8-25-5-12 4-20-7-13-17 5-7 4-16 12-22Z"/>
+    </g>
+    <circle cx="934" cy="166" r="101" fill="url(#shadow)"/>
+    <path d="M841 121c24-35 62-55 103-55" stroke="#FFF7F1" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="1095" cy="133" r="18" fill="#D8BFC5"/>
+  <circle cx="1088" cy="127" r="5" fill="#FFF7F1" fill-opacity=".4"/>
+  <circle cx="787" cy="215" r="8" fill="#B58A55"/>
+  <path d="m1081 231 43-19" stroke="#FFF7F1" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="1127" cy="210" r="3" fill="#FFF7F1"/>
+</svg>
