@@ -9,11 +9,39 @@
       <stop stop-color="#A78BFA" stop-opacity=".3"/>
       <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="planet" x1="814" y1="72" x2="1059" y2="273" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F0D8D5"><animate attributeName="stop-color" values="#F0D8D5;#F7D8A8;#C7B6FF;#F0D8D5" dur="14s" repeatCount="indefinite"/></stop>
-      <stop offset=".42" stop-color="#B88EBD"><animate attributeName="stop-color" values="#B88EBD;#E5A18E;#9FC7E4;#B88EBD" dur="14s" begin="-4s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#684177"><animate attributeName="stop-color" values="#684177;#8C4B78;#4B628E;#684177" dur="14s" begin="-8s" repeatCount="indefinite"/></stop>
-    </linearGradient>
+    <radialGradient id="planet" cx="30%" cy="24%" r="78%">
+      <stop offset="0" stop-color="#F1E9F5"><animate attributeName="stop-color" values="#F1E9F5;#E5ECF5;#F1E9F5" dur="30s" repeatCount="indefinite"/></stop>
+      <stop offset=".38" stop-color="#A997B9"><animate attributeName="stop-color" values="#A997B9;#A0B1C9;#A997B9" dur="30s" repeatCount="indefinite"/></stop>
+      <stop offset=".76" stop-color="#685B7D"/>
+      <stop offset="1" stop-color="#272138"/>
+    </radialGradient>
+    <radialGradient id="planet-glow">
+      <stop offset=".72" stop-color="#B9A6E8" stop-opacity="0"/>
+      <stop offset=".9" stop-color="#CBB7E7" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet-atmosphere">
+      <stop offset=".91" stop-color="#E8DDF5" stop-opacity="0"/>
+      <stop offset=".97" stop-color="#E8DDF5" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity=".08"/>
+    </radialGradient>
+    <radialGradient id="moon-surface" cx="30%" cy="24%" r="78%">
+      <stop stop-color="#FFF8F4"/>
+      <stop offset=".48" stop-color="#D7C5DB"/>
+      <stop offset="1" stop-color="#51435F"/>
+    </radialGradient>
+    <radialGradient id="moon-small-surface" cx="30%" cy="24%" r="78%">
+      <stop stop-color="#FFF0CF"/>
+      <stop offset=".5" stop-color="#D6AD78"/>
+      <stop offset="1" stop-color="#60476B"/>
+    </radialGradient>
+    <filter id="planet-texture" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="14" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0" result="mono"/>
+      <feComponentTransfer in="mono">
+        <feFuncA type="table" tableValues="0 .18"/>
+      </feComponentTransfer>
+    </filter>
     <linearGradient id="shadow" x1="907" y1="89" x2="1037" y2="263" gradientUnits="userSpaceOnUse">
       <stop stop-color="#291638" stop-opacity="0"/>
       <stop offset="1" stop-color="#1A1029" stop-opacity=".82"/>
@@ -49,6 +77,7 @@
   <text x="78" y="158" fill="#FFF7F1" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" letter-spacing="2">AYA NAKKABI</text>
   <text x="82" y="196" fill="#D8BFC5" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2">BUILDING DIGITAL WORLDS, ONE IDEA AT A TIME</text>
   <path d="M83 226h236" stroke="#B58A55" stroke-opacity=".8"/>
+  <circle cx="934" cy="166" r="112" fill="url(#planet-glow)"/>
   <circle cx="934" cy="166" r="125" stroke="#CDB3D8" stroke-opacity=".22"/>
   <ellipse cx="934" cy="166" rx="166" ry="48" transform="rotate(-17 934 166)" stroke="url(#orbit)" stroke-width="2"/>
   <g transform="translate(934 166) rotate(-17)" fill="none" stroke="url(#orbit)" stroke-width="1.5">
@@ -58,25 +87,28 @@
     <ellipse rx="184" ry="68" opacity=".32"/>
   </g>
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="10s" repeatCount="indefinite"/>
     <circle cx="934" cy="166" r="101" fill="url(#planet)"/>
-    <g clip-path="url(#planet-clip)" opacity=".34" fill="#684177">
-      <path d="M837 107c21-16 31-4 48-13 13-7 16-21 34-18 17 2 14 18 2 28-14 11-2 23-19 31-12 6-29-2-42 9-15 12-29 1-28-14 1-9-5-16 5-23Z"/>
-      <path d="M961 158c17-17 42-11 49 1 9 15-6 22 5 35 9 11 4 25-11 28-15 4-25-10-37-4-16 9-31-5-24-20 6-13 5-29 18-40Z"/>
-      <path d="M861 204c10-9 24-7 30 2 7 11 0 16 7 24 6 8 0 17-11 18-10 1-15-8-25-5-12 4-20-7-13-17 5-7 4-16 12-22Z"/>
+    <g clip-path="url(#planet-clip)">
+      <path d="M842 126c8-20 23-26 39-22 8 2 11 10 22 11 14 2 17 10 11 19-4 6-14 3-19 10-7 9-17 10-25 4-6-4-10 2-17 1-13-1-18-10-11-23Z" fill="#E7DDEB" opacity=".17"/>
+      <path d="M946 92c12-12 30-10 38-1 5 6 3 12 12 16 11 5 13 14 5 21-7 6-17 1-22 9-6 10-18 10-24 2-5-7-13-5-18-12-7-10-1-25 9-35Z" fill="#E5D9EA" opacity=".15"/>
+      <path d="M958 190c11-12 27-9 32 0 5 8-2 14 5 21 5 6 2 15-6 18-9 3-15-5-22-2-9 4-18-2-16-12 1-8 1-17 7-25Z" fill="#E6DCEB" opacity=".12"/>
+      <path d="M848 159c17-8 29-8 43-3 13 5 24 6 38 1" stroke="#F7F1FA" stroke-opacity=".14" stroke-width="5" stroke-linecap="round"/>
+      <path d="M879 221c17-8 30-7 43-2 11 4 22 4 32 0" stroke="#F7F1FA" stroke-opacity=".1" stroke-width="3" stroke-linecap="round"/>
+      <path d="M865 91c15-7 31-8 45-3" stroke="#FFF8FF" stroke-opacity=".16" stroke-width="2" stroke-linecap="round"/>
+      <rect x="833" y="65" width="202" height="202" fill="#FFFFFF" filter="url(#planet-texture)" opacity=".36"/>
     </g>
     <circle cx="934" cy="166" r="101" fill="url(#shadow)"/>
-    <path d="M841 121c24-35 62-55 103-55" stroke="#FFF7F1" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="934" cy="166" r="101" fill="none" stroke="url(#planet-atmosphere)" stroke-width="3"/>
+    <path d="M841 121c24-35 62-55 103-55" stroke="#FFF7F1" stroke-opacity=".66" stroke-width="2.5" stroke-linecap="round"/>
   </g>
   <g transform="translate(934 166) rotate(-17)">
-    <circle r="13" fill="#D8BFC5" stroke="#FFF7F1" stroke-opacity=".65" stroke-width="1.5">
-      <animate attributeName="fill" values="#D8BFC5;#F0D8D5;#B9A6E8;#D8BFC5" dur="12s" repeatCount="indefinite"/>
+    <circle r="13" fill="url(#moon-surface)" stroke="#FFF7F1" stroke-opacity=".7" stroke-width="1.2">
       <animateMotion dur="18s" repeatCount="indefinite" path="M 150,0 C 150,24.3 82.8,44 0,44 C -82.8,44 -150,24.3 -150,0 C -150,-24.3 -82.8,-44 0,-44 C 82.8,-44 150,-24.3 150,0"/>
     </circle>
   </g>
   <g transform="translate(934 166) rotate(24)">
-    <circle r="8" fill="#B58A55" stroke="#FFF7F1" stroke-opacity=".65" stroke-width="1">
-      <animate attributeName="fill" values="#B58A55;#E5A18E;#A78BFA;#B58A55" dur="15s" begin="-3s" repeatCount="indefinite"/>
+    <circle r="8" fill="url(#moon-small-surface)" stroke="#FFF7F1" stroke-opacity=".7" stroke-width="1">
       <animateMotion dur="27s" begin="-8s" repeatCount="indefinite" path="M 184,0 C 184,37.6 101.5,68 0,68 C -101.5,68 -184,37.6 -184,0 C -184,-37.6 -101.5,-68 0,-68 C 101.5,-68 184,-37.6 184,0"/>
     </circle>
   </g>
