@@ -10,9 +10,9 @@
       <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="planet" x1="814" y1="72" x2="1059" y2="273" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F0D8D5"/>
-      <stop offset=".42" stop-color="#B88EBD"/>
-      <stop offset="1" stop-color="#684177"/>
+      <stop stop-color="#F0D8D5"><animate attributeName="stop-color" values="#F0D8D5;#F7D8A8;#C7B6FF;#F0D8D5" dur="14s" repeatCount="indefinite"/></stop>
+      <stop offset=".42" stop-color="#B88EBD"><animate attributeName="stop-color" values="#B88EBD;#E5A18E;#9FC7E4;#B88EBD" dur="14s" begin="-4s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#684177"><animate attributeName="stop-color" values="#684177;#8C4B78;#4B628E;#684177" dur="14s" begin="-8s" repeatCount="indefinite"/></stop>
     </linearGradient>
     <linearGradient id="shadow" x1="907" y1="89" x2="1037" y2="263" gradientUnits="userSpaceOnUse">
       <stop stop-color="#291638" stop-opacity="0"/>
@@ -37,6 +37,12 @@
     <circle cx="623" cy="88" r="1.7" opacity=".8"/><circle cx="731" cy="263" r="1" opacity=".6"/>
     <circle cx="777" cy="54" r="1.4" opacity=".7"/><circle cx="1105" cy="73" r="1.7" opacity=".8"/>
     <circle cx="1132" cy="232" r="1.1" opacity=".7"/><circle cx="104" cy="166" r="1" opacity=".7"/>
+  </g>
+  <g fill="#FFF7F1">
+    <path d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z" transform="translate(705 82)" opacity=".2"><animate attributeName="opacity" values=".15;1;.15" dur="2.7s" repeatCount="indefinite"/></path>
+    <path d="M0-6 1.5-1.5 6 0 1.5 1.5 0 6-1.5 1.5-6 0-1.5-1.5Z" transform="translate(650 231)" opacity=".2"><animate attributeName="opacity" values=".15;1;.15" dur="3.4s" begin="-1.3s" repeatCount="indefinite"/></path>
+    <path d="M0-7 1.7-1.7 7 0 1.7 1.7 0 7-1.7 1.7-7 0-1.7-1.7Z" transform="translate(1124 178)" opacity=".2"><animate attributeName="opacity" values=".15;1;.15" dur="2.2s" begin="-.8s" repeatCount="indefinite"/></path>
+    <path d="M0-5 1.2-1.2 5 0 1.2 1.2 0 5-1.2 1.2-5 0-1.2-1.2Z" transform="translate(398 72)" opacity=".2"><animate attributeName="opacity" values=".15;1;.15" dur="3.1s" begin="-1.9s" repeatCount="indefinite"/></path>
   </g>
   <path d="M82 97h54" stroke="#C9A6CF" stroke-width="2"/>
   <text x="82" y="84" fill="#D9B9DF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4">FULL-STACK DEVELOPER  ·  PRODUCT STRATEGIST</text>
